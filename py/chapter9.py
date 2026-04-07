@@ -21,4 +21,3 @@ print(student_records)
 
 #Exercise 2:
 
-student_records["student_003"] =
